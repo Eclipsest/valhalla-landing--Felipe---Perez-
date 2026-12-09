@@ -29,15 +29,16 @@
 2. **Grid o Flexbox según el contenido:** utilicé Flexbox en elementos alineados en una sola dirección, como el formulario de suscripción, el contenido de las tarjetas y la navegación. En cambio, usé Grid mediante las clases de Bootstrap y columnas `row` para organizar secciones completas y distribuir el contenido en 2 o 3 columnas en escritorio; en móvil se apilan.
 3. **Menú sin JavaScript:** resolví el menú móvil con un `input` de tipo `checkbox` conectado por `id` a una etiqueta visible. La pseudoclase `:checked` junto con CSS muestra u oculta la navegación al pulsar el botón “Menú”, sin dependencias de JavaScript.
 
-## Plus realizados
+## Plus realizados (A)
 
 - Diseño adaptable para móvil y escritorio.
 - Carrusel móvil de testimonios construido solo con HTML y CSS, usando enlaces de destino, `:target` y desplazamiento con `scroll-snap`.
 - Navegación móvil desplegable sin JavaScript.
 - Uso de Bootstrap para la cuadrícula responsive y utilidades de alineamiento.
 - Atributos `alt` en las imágenes y etiquetas `label` en los campos de formulario.
+- Al realizar el Plus (A) no añadi ningun framework al realizarlo.
 
-No hice el Plus A, por lo que no  elegi ningún framework adicional 
+
 
 ## Declaración de uso de IA
 
